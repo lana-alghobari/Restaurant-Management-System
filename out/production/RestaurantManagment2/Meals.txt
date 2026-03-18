@@ -1,0 +1,7 @@
+meal num	Meals	Ingredients	price	times ordered
+0	Pizza	"dough , sauce , cheese , toppings"	14.99	0
+0	Shawarma	"bread , shawarma , garlic , pickles"	14.99	0
+0	Burger	"buns , meat , lettuce , pickles , sauces"	5.99	0
+0	Hotdog	"buns , hotdog , cheese , lettuce"	5.99	0
+0	Spaghetti	"spaghetti , sauce , cheese"	7.99	0
+0	Garlic Bread	"dough , garlic , cheese , toppings"	2.99	0
